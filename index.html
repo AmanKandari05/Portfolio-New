@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aman Kandari — Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Devicon for skill logos -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.14.0/devicon.min.css">
+
+  <link rel="stylesheet" href="style.css" />
+  <meta name="theme-color" content="#00bcd4">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <div class="logo">
+        <a href="#hero">Aman Kandari</a>
+      </div>
+
+      <nav class="nav">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects-preview">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="bulbButton" class="icon-btn" aria-label="Toggle dark mode">💡</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Hi, I'm <span class="accent">Aman Kandari</span></h1>
+          <p class="lead">Aspiring Web Developer · Designer · Tech Enthusiast · Creator</p>
+          <div class="hero-cta">
+            <a class="btn" href="#projects-preview">See Projects</a>
+            <a class="btn ghost" href="#contact">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <!-- small profile card; replace image if you have one -->
+          <div class="profile-photo">AK</div>
+          <p><strong>Location:</strong> Dehradun, India</p>
+          <p><strong>Degree:</strong> B.Tech — Computer Science (Graphic Era Hill University)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="segment">
+      <div class="container">
+        <h2>About Me</h2>
+        <p class="muted">
+           I am Aman Kandari from Dehradun, a Computer Science Engineering graduate from Graphic Era Hill University. 
+          I have a strong command of C, C++, Python, Java, SQL, and HTML. Passionate and goal-oriented,
+           I am always eager to learn and embrace new challenges. My short-term goal is to secure a position 
+           in a reputed company where I can apply my skills and grow professionally. In the long run, 
+           I aspire to make a significant impact in the field of engineering. With a proactive mindset and a drive for excellence,
+            I am committed to continuous learning and contributing effectively to any team.
+        </p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="segment">
+      <div class="container">
+        <h2>Skills & Technologies</h2>
+        <p class="muted">Click a logo to view the language/tech site.</p>
+
+        <div class="skills-grid" aria-hidden="false">
+          <!-- each skill card -->
+          <a class="skill" href="https://en.cppreference.com/w/" target="_blank" rel="noopener">
+            <i class="devicon-cplusplus-plain colored skill-icon" aria-hidden="true"></i>
+            <span id="l">C++</span>
+          </a>
+
+          <a class="skill" href="https://www.python.org/" target="_blank" rel="noopener">
+            <i class="devicon-python-plain skill-icon"></i>
+            <span id="l">Python</span>
+          </a>
+
+          <a class="skill" href="https://www.oracle.com/java/" target="_blank" rel="noopener">
+            <i class="devicon-java-plain skill-icon"></i>
+            <span id="l">Java</span>
+          </a>
+
+          <a class="skill" href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener">
+            <i class="devicon-html5-plain skill-icon"></i>
+            <span id="l">HTML5</span>
+          </a>
+
+          <a class="skill" href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener">
+            <i class="devicon-css3-plain skill-icon"></i>
+            <span id="l">CSS3</span>
+          </a>
+
+          <a class="skill" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener">
+            <i class="devicon-javascript-plain skill-icon"></i>
+            <span id="l">JavaScript</span>
+          </a>
+
+          <a class="skill" href="https://www.mysql.com/" target="_blank" rel="noopener">
+            <i class="devicon-mysql-plain skill-icon"></i>
+            <span id="l">SQL / MySQL</span>
+          </a>
+
+          <a class="skill" href="https://www.tensorflow.org/" target="_blank" rel="noopener">
+            <i class="devicon-tensorflow-original skill-icon"></i>
+            <span id="l">TensorFlow</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS PREVIEW -->
+    <section id="projects-preview" class="segment">
+      <div class="container">
+        <h2>Featured Projects</h2>
+        <p class="muted">A few highlights — click View Project to open the GitHub repo.</p>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div class="project-thumb">DF</div>
+            <div class="project-body">
+              <h3>Deepfake Image Detection</h3>
+              <p>Deep learning pipeline using CNN (TensorFlow / Keras) to classify real vs fake images.</p>
+              <div class="project-actions">
+                <a class="btn small" href="https://github.com/AmanKandari05/DeepfakeDetection" target="_blank" rel="noopener">View Project</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+          <div class="project-thumb">CB</div>
+          <div class="project-body">
+            <h3>CHAR-DHAM Booking</h3>
+            <p>This project is a web-based Char Dham Yatra Booking System designed to simplify the initial booking process for pilgrims.</p>
+            <p><strong>Tech:</strong> HTML,CSS,JAVASCRIPT</p>
+            <div class="project-actions">
+              <a class="btn small" href="https://amankandari05.github.io/CharDham-Booking/" target="_blank" rel="noopener">Live Link</a>
+            </div>
+          </div>
+        </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <div class="project-thumb">MC</div>
+            <div class="project-body">
+              <h3>Mini Compiler (Frontend)</h3>
+              <p>A web-based frontend (Flask) demonstrating lexical analysis, parsing and IR generation.</p>
+              <div class="project-actions">
+                <a class="btn small" href="https://github.com/AmanKandari05/Mini-Compiler" target="_blank" rel="noopener">View Project</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="center">
+          <a class="btn outline" href="projects.html">Explore More Projects →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="segment">
+      <div class="container">
+        <h2>Contact Me</h2>
+        <p class="muted">Send me a message — the form will open your email client.</p>
+
+        <form id="contactForm" class="contact-form" onsubmit="handleContact(event)">
+          <label for="name">Name</label>
+          <input id="name" type="text" required placeholder="Your name">
+
+          <label for="email">Email</label>
+          <input id="email" type="email" required placeholder="your@email.com">
+
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" required placeholder="Write a short message..."></textarea>
+
+          <div class="form-actions">
+            <button type="submit" class="btn">Send Message</button>
+            <a class="btn ghost" href="mailto:amangehuwork124@gmail.com">Or email directly</a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>
+        <p>Connect: <a href="mailto:amangehuwork124@gmail.com">amangehuwork124@gmail.com</a></p>
+      </div>
+      <div>
+        <a href="https://www.linkedin.com/in/aman-kandari-470483263" target="_blank" rel="noopener">LinkedIn</a> |
+        <a href="https://github.com/AmanKandari05" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2025 Aman Kandari</p>
+    <button id="topBtn" class="top-btn" aria-label="Back to top">⬆</button>
+  </footer>
+
+  <script src="theme.js"></script>
+</body>
+</html>
